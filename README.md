@@ -96,7 +96,7 @@
 - **課程**：Python 程式設計與應用
 - **簡介**：以 Python 與 OpenCV 製作的影像處理桌面程式，左側顯示原始影像、右側即時顯示處理結果，共整合 16 項功能，涵蓋灰階、二值化、濾波、邊緣偵測，以及馬賽克、油畫、故障藝術等創意效果。
 - **使用工具**：Python、OpenCV、Tkinter、Jupyter Notebook
-- 🔗 [作品詳細說明](projects/image-processing-workbench.md)｜[📄 簡報報告 PDF](image-processing-workbench-report.pdf)
+- 🔗 [📄 簡報報告 PDF](image-processing-workbench-report.pdf)
 
 ---
 
