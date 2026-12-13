@@ -2,12 +2,6 @@
 <p align="center">🎓 淡江大學 資訊傳播學系 三年級</p>
 <p align="center">💻 對前端開發、UI/UX、影音內容與數位技術有濃厚興趣｜📍 台灣</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/學校-淡江大學-blue" />
-  <img src="https://img.shields.io/badge/科系-資訊傳播學系-green" />
-  <img src="https://img.shields.io/badge/學習中-多媒體與電腦視覺應用-orange" />
-</p>
-
 ---
 
 ## 🙋 關於我 (About Me)
