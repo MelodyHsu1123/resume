@@ -1,5 +1,6 @@
 <h1 align="center">👋 嗨，我是許詠媚（Melody Hsu）</h1>
 <p align="center">🎓 淡江大學 資訊傳播學系 三年級</p>
+<p align="center">💻 對前端開發、UI/UX、影音內容與數位技術有濃厚興趣｜📍 台灣</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/學校-淡江大學-blue" />
@@ -11,41 +12,52 @@
 
 ## 🙋 關於我 (About Me)
 
-【3～5 句話：科系背景、興趣、為什麼修微學程、想發展的方向】
+我就讀淡江大學資訊傳播學系，具備資訊技術與數位媒體整合能力，喜歡透過設計與程式解決問題。平時接觸的領域包括網頁前端開發、UI / UX 設計、數位內容製作、社群與影音企劃，以及 AI 工具應用。我喜歡學習新技術，也樂於參與實作專案與團隊合作。
+
+> 「用科技與創意，打造更好的數位體驗。」
 
 ### ✨ 個人特色
-**專業技能**：【例如：資料整理、Excel 報表】  
-*持續學習*：【目前正在學的主題，例如 Python、Markdown、GitHub】  
-🎨 **個人興趣**：【閱讀、攝影、運動…】
+**專業技能**：網頁前端開發、UI / UX 設計、影片剪輯  
+*持續學習*：多媒體與電腦視覺應用、AI 工具應用、Git / GitHub  
+🎨 **個人興趣**：數位內容製作、社群與影音企劃
 
 ---
 
 ## 🎓 教育背景 (Education)
 
-| 時間 | 學校 / 科系 | 說明 |
-| --- | --- | --- |
-| 【20XX – 至今】 | [淡江大學](https://www.tku.edu.tw)【科系】 | 【主修、相關修課】 |
-| 【20XX – 20XX】 | 【高中／職】 | 【科別或特色】 |
+| 時間 | 學校 / 科系 |
+| --- | --- |
+| 【2025 – 至今】 | [淡江大學](https://www.tku.edu.tw) 資訊傳播學系 |
+| 【2020 – 2023】 | [金甌女中](https://share.google/Zqau0Er0BKW7LHSqR) 普通科 |
 
 ---
 
 ## 🛠️ 專業技能 (Skills)
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white)
 
+### 程式與技術
 | 技能 | 程度 | 使用情境 |
 | --- | --- | --- |
-| Excel | 熟悉 | 【例如：整理資料表】 |
-| Python | 入門 | 【例如：基礎程式練習】 |
-| 【其他技能】 | 【　】 | 【　】 |
+| HTML / CSS / JavaScript | 【入門／中階／進階】 | 【例如：課堂網頁作業】 |
+| Python | 【入門／中階／進階】 | 【　】 |
+| Git / GitHub | 【入門／中階／進階】 | 製作個人數位履歷 |
+| 基礎 SQL | 【入門】 | 【　】 |
 
-**我的工作流程**
-1. 整理資料
-2. 分析與練習
-3. 製作履歷與作品
+### 設計與影音
+| 技能 | 程度 | 使用情境 |
+| --- | --- | --- |
+| UI / UX 設計（Figma） | 【　】 | 【　】 |
+| 影片剪輯 | 【　】 | 【　】 |
+| 社群視覺設計（Canva） | 【　】 | 【　】 |
+| 簡報設計 | 【　】 | 【　】 |
 
 ```python
 print("Hello!")
@@ -69,7 +81,7 @@ print("Hello!")
 
 ## 🧩 微學程學習內容與心得 (Micro-program)
 
-**微學程名稱**：【　】　**修習期間**：【　】
+**微學程名稱**：多媒體與電腦視覺應用　**修習期間**：【　】
 
 | 課程名稱 | 學習重點 | 我的收穫 |
 | --- | --- | --- |
@@ -77,7 +89,7 @@ print("Hello!")
 | 【課程 2】 | 【　】 | 【　】 |
 
 ### 🔀 跨領域學習
-【說明我的本科系專業，如何與微學程內容結合，例如：用資料工具輔助本科系的學習】
+【說明資訊傳播學系的專業，如何與微學程內容結合，例如：把影音與設計能力結合電腦視覺技術】
 
 ### 💭 學習心得
 【200～300 字：學到什麼、遇到的困難與克服方式、對未來的幫助】
@@ -89,7 +101,7 @@ print("Hello!")
 ### 📌 作品一：【作品名稱】
 - **簡介**：【做了什麼、解決什麼問題】
 - **我的角色**：【個人／組員，負責什麼】
-- **使用工具**：【Excel／Python／Markdown…】
+- **使用工具**：【HTML／Figma／Python…】
 - 🔗 [查看作品說明](projects/demo.md)
 
 <img src="images/demo.png" width="300" alt="作品照片">
@@ -97,10 +109,9 @@ print("Hello!")
 ---
 
 ## 🏆 其他經歷 (Others)
-> 沒有的項目請直接刪除整行，不要硬填。
 
-- **證照／競賽**：【名稱／年份／成果】
-- **社團／實習**：【單位／職務／做了什麼】
+- **證照／競賽**：【名稱／年份／成果，沒有就刪除此行】
+- **社團／實習**：【單位／職務／做了什麼，沒有就刪除此行】
 
 ---
 
@@ -114,4 +125,4 @@ print("Hello!")
 
 ---
 
-<p align="center">📫 聯絡方式：【Email 或 GitHub 連結】</p>
+<p align="center">📫 聯絡方式：【Email 或 GitHub：<a href="https://github.com/MelodyHsu1123">MelodyHsu1123</a>】</p>
